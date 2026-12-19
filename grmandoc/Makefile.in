@@ -87,6 +87,7 @@ ifeq ("gcc","@CC@")
 CWARN=		$(filter-out -Wshadow -Wmissing-prototypes -Wsign-compare, @CWARN@ $(CWALL))
 CWARN+=		-Wno-unused-parameter -Wno-unused-variable -Wno-unused-but-set-variable -Wno-implicit-fallthrough
 CWARN+=		-Wno-cast-function-type -Wno-misleading-indentation
+CFLAGS+=	-std=gnu17
 else
 CWARN=		@CWARN@ $(CWALL)
 endif
